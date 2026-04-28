@@ -1,0 +1,135 @@
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam Patel | Official Website</title>
+    <link rel="stylesheet" href="rinku2.css">
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #ff0000; 
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+
+.btn:hover {
+    background-color: #cc0000;
+    transform: scale(1.05);
+}
+
+
+.clicked-blue {
+    background-color: #0000ff !important;
+    box-shadow: 0 0 10px rgba(0, 0, 255, 0.5);
+}
+</style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo" >
+        <a href="https://youtube.com/@shivampatel1916?sub_confirmation=1"> <img src="1.png" alt="Shivam Patel Logo "class="logo-img">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="highlight">Shivam Patel</span></h1>
+            <p>900K+ Subscribers on YouTube | Content Creator & Influencer</p>
+         
+            <a href="https://youtube.com/@shivampatel1916?sub_confirmation=1" target="_blank" class="btn js-color-btn" >Subscribe Now</a>
+        
+        </div>
+    </header>
+
+    <section class="stats">
+        <div class="stat-box">
+            <h2 id="subCount">9,00,000+</h2>
+            <p>Total Subscribers</p>
+        </div>
+        <div class="stat-box">
+            <h2>1,000+</h2>
+            <p>Recent Views</p>
+        </div>
+        <div class="stat-box">
+            <h2>Active</h2>
+            <p>Community</p>
+        </div>
+    </section>
+
+  <section id="videos" class="video-section">
+    <h2>Latest Published Content</h2>
+    
+    <div class="video-card">
+        <div class="video-wrapper">
+            <a href="https://youtube.com/watch?v=dOuBb4bmJTg" target="_blank">
+                <img src="https://img.youtube.com/vi/dOuBb4bmJTg/maxresdefault.jpg" alt="Video Thumbnail" class="thumb-img">
+                
+                <div class="play-icon">
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </a>
+        </div>
+
+        <div class="video-info">
+            <h3>#shivampatel1916</h3>
+            <p>Engagement: 92.1% Avg. Viewed</p>
+            <a href="https://youtube.com/watch?v=dOuBb4bmJTg" target="_blank" class="btn js-color-btn">
+                Watch Now
+            </a>
+        </div>
+    </div>
+</section>
+
+
+    <footer id="contact">
+        <p>Follow Me On</p>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/shivam_patel_yt_?igsh=MWR1cXVnZnBqa2hlbw=="><i class="fab fa-instagram"></i></a>
+            <a href="https://youtube.com/@shivampatel1916?si=wkUpJz7F6I2pM-hR"><i class="fab fa-youtube"></i></a>
+            <a href="https://x.com/ShivamPatel1916"><i class="fab fa-twitter"></i></a>
+        </div>
+         <div class="footer-links" style="margin-top: 20px;">
+        <a href="p.html" style="color: #888; text-decoration: none; font-size: 14px;">Privacy Policy</a> | 
+        <a href="tc.html" style="color: #888; text-decoration: none; font-size: 14px;">Terms & Conditions</a>
+    </div>
+        <p>&copy; 2026 Shivam Patel. All Rights Reserved.</p>
+    </footer>
+
+    <script src="rinku3.js"></script>
+<script>
+    // 1. उन सभी बटनों को चुनें जिनमें 'js-color-btn' क्लास है
+    const colorButtons = document.querySelectorAll('.js-color-btn');
+
+    // 2. हर बटन पर नजर रखें (Loop)
+    colorButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            // 3. जैसे ही क्लिक हो, 'clicked-blue' क्लास जोड़ दें
+            this.classList.add('clicked-blue');
+            
+            // 4. (Optional) बटन का टेक्स्ट भी बदल सकते हैं
+            if(this.innerText === "Subscribe Now") {
+                this.innerText = "Subscribed!";
+            }
+        });
+    });
+</script>
+</body>
+</html>

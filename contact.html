@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam Patel | Official Website</title>
+    <link rel="stylesheet" href="rinku2.css">
+    <link rel="stylesheet" href="rinku3.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            
+            emailjs.init("7IHjNm8K4cuhHCo2L"); 
+        })();
+    </script>
+
+    <style>
+       
+        .contact-section {
+            padding: 80px 10%;
+            background: #1a1a1a;
+        }
+        .contact-container {
+            display: flex;
+            gap: 50px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        .contact-info h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: white;
+        }
+        .highlight { color: #ff0000; }
+        .contact-info p { color: #ccc; }
+        .contact-details { margin-top: 30px; }
+        .detail-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            font-size: 18px;
+            color: white;
+        }
+        .detail-item i {
+            color: #ff0000;
+            margin-right: 15px;
+            font-size: 22px;
+        }
+        
+        .contact-form-container {
+            flex: 1;
+            min-width: 300px;
+            background: #282828;
+            padding: 30px;
+            border-radius: 15px;
+        }
+        .input-group { margin-bottom: 20px; }
+        .input-group input, .input-group textarea {
+            width: 100%;
+            padding: 12px;
+            background: #0f0f0f;
+            border: 1px solid #444;
+            color: white;
+            border-radius: 8px;
+            outline: none;
+        }
+        .input-group input:focus, .input-group textarea:focus { border-color: #ff0000; }
+        .submit-btn {
+            width: 100%;
+            padding: 12px;
+            background: #ff0000;
+            color: white;
+            cursor: pointer;
+            border: none;
+            border-radius: 8px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+        .submit-btn:hover { background: #cc0000; }
+        #formStatus {
+            margin-top: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="https://youtube.com/@shivampatel1916?sub_confirmation=1"> <img src="1.png" alt="Shivam Patel Logo "class="logo-img">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Get In <span class="highlight">Touch</span></h2>
+                <p>For business inquiries or collaborations, please fill out the form below or email us directly.</p>
+                
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>spshivamp1916@gmail.com</span>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Uttar Pradesh, India</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-container">
+                <form id="contactForm">
+                    <div class="input-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" name="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+                <p id="formStatus"></p>
+            </div>
+        </div>
+    </section>
+
+   <footer id="contact">
+        <p>Follow Me On</p>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/shivam_patel_yt_?igsh=MWR1cXVnZnBqa2hlbw=="><i class="fab fa-instagram"></i></a>
+            <a href="https://youtube.com/@shivampatel1916?si=wkUpJz7F6I2pM-hR"><i class="fab fa-youtube"></i></a>
+            <a href="https://x.com/ShivamPatel1916"><i class="fab  fa-twitter"></i></a>
+        </div>
+         <div class="footer-links" style="margin-top: 20px;">
+        <a href="p.html" style="color: #888; text-decoration: none; font-size: 14px;">Privacy Policy</a> | 
+        <a href="tc.html" style="color: #888; text-decoration: none; font-size: 14px;">Terms & Conditions</a>
+    </div>
+        <p>&copy; 2026 Shivam Patel. All Rights Reserved.</p>
+    </footer>
+
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            const btn = document.querySelector('.submit-btn');
+            const status = document.getElementById('formStatus');
+            
+            btn.innerText = "Sending...";
+            btn.disabled = true;
+
+            
+            emailjs.sendForm('service_qzkzgdj', 'template_3vllpmv', this)
+                .then(function() {
+                    status.style.color = "#00ff00";
+                    status.innerText = "Thank you ! your message has been sent.";
+                    btn.innerText = "Send Message";
+                    btn.disabled = false;
+                    document.getElementById('contactForm').reset();
+                }, function(error) {
+                    status.style.color = "#ff0000";
+                    status.innerText = "Error! message not sent.";
+                    btn.innerText = "Send Message";
+                    btn.disabled = false;
+                    console.log('FAILED...', error);
+                });
+        });
+    </script>
+
+</body>
+</html>

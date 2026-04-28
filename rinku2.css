@@ -1,0 +1,260 @@
+ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f0f0f; 
+    color: white;
+    scroll-behavior: smooth;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #1a1a1a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff0000;
+}
+ 
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+
+.logo-img {
+    width: 50px;           
+    height: 50px;          
+    border-radius: 50%;   
+    object-fit: cover;    
+    border: 2px solid #ff0000; 
+    transition: transform 0.3s ease;}
+
+
+.logo-img:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10%; 
+    background: #1a1a1a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+margin-left: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;     
+                 
+                 transition:0.1s;
+    
+}
+
+.nav-links a:hover {
+    color: #ff0000;
+}
+
+
+.hero {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://via.placeholder.com/1500x800'); 
+    background-size: cover;
+}
+
+.highlight {
+    color: #ff0000;
+}
+
+.btn {
+    display: inline-block;
+    
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #ff0000;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+         
+}
+
+.btn a:hover{transform:scale(0.9);
+transition:0.2s;
+
+
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 10%;
+    background: #1a1a1a;
+}
+
+.stat-box h2 {
+    font-size: 35px;
+    color: #ff0000;
+}
+
+.video-section, .video-card {
+    overflow: hidden; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 50px 2.5%;
+}
+
+
+.video-wrapper {
+    position: relative;
+    width: 80%;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+
+.thumb-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.video-wrapper:hover {
+    transform: scale(0.95);
+}
+
+
+.play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgba(255, 0, 0, 0.9);
+    font-size: 60px;
+    transition: 0.3s;
+}
+
+.video-wrapper:hover .play-icon {
+    color: #fff;
+    font-size: 70px;
+}
+
+
+footer {
+    padding: 40px;
+    text-align: center;
+    background: #1a1a1a;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 25px;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+                 transform: scale(0.9);
+                 display:inline-block;
+                 transition:0.2s;
+    color: #ff0000;
+}
+
+.footer-links a:hover { 
+                    text-decoration: underline; color: #ff0000 !important;
+                     transform: scale(0.9);
+                 display:inline-block;
+                 transition:0.2s; }
+
+@media (max-width: 768px) {
+    
+    .navbar {
+        flex-direction: column;
+        padding: 15px 5%;
+    }
+
+    .nav-links {
+        margin-top: 15px;
+        flex-direction: row; 
+        justify-content: center;
+        padding: 0;
+    }
+
+    .nav-links li {
+        margin: 0 10px; 
+    }
+
+    
+    .hero {
+        height: 60vh;
+        padding: 0 5%;
+    }
+
+   
+    .stats {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+
+    
+    .video-section {
+        padding: 40px 5%;
+    }
+
+    .video-placeholder {
+        height: 200px; 
+        font-size: 30px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .nav-links {
+        font-size: 14px;
+    }
+    
+    .stat-box h2 {
+        font-size: 28px;
+    }
+}

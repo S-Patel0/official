@@ -1,0 +1,205 @@
+
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam Patel | Official Website</title>
+    <link rel="stylesheet" href="rinku2.css">
+    <link rel="stylesheet" href="rinku3.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+       
+        
+
+        .video-sectiona { padding: 60px 10%; background-color: #0f0f0f; }
+        .section-title { text-align: center; margin-bottom: 40px; }
+        .highlight { color: #ff0000; }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .video-carda {
+            background: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #333;
+            transition: transform 0.3s ease;
+        }
+
+        .video-carda:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(255, 0, 0, 0.4);
+        }
+
+       
+        .thumbnail-container {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            overflow: hidden;
+        }
+
+        .thumbnail-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .video-info { padding: 15px; }
+        .video-info h3 { font-size: 17px; margin: 0 0 15px 0; color: #fff; }
+
+        .card-footer { display: flex; justify-content: space-between; align-items: center; }
+
+        .badge {
+            background: #ff0000;
+            color: #fff;
+            padding: 4px 8px;
+            font-size: 11px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+
+        .watch-btn {
+            background-color: #007bff;
+            color: #fff;
+            padding: 8px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+       
+            display: inline-block;
+    
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            }
+        
+      .watch-btn, .btn-view-all {
+            transition: transform 0.3s ease;
+            }
+
+      .watch-btn:hover, .btn-view-all:hover {
+                                              transform: scale(0.9);
+                                                                       }
+
+        .more-videos { text-align: center; margin-top: 50px; }
+        .btn-view-all {
+            background-color: #ff0000;
+            color: white;
+            padding: 12px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+
+           font-size: 18px;
+    display: inline-block;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+            
+        }
+
+        .btn-view-all:hover {
+    transform: scale(0.9); 
+    background-color: #cc0000; 
+}
+
+
+.btn-view-all:active {
+    transform: scale(0.85); 
+}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="https://youtube.com/@shivampatel1916?sub_confirmation=1"> <img src="1.png" alt="Shivam Patel Logo "class="logo-img">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="videos.html">Videos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="videos" class="video-sectiona">
+        <div class="section-title">
+            <h2>Latest <span class="highlight">Content</span></h2>
+            <p>मेरे चैनल के सबसे बेहतरीन वीडियो यहाँ देखें।</p>
+        </div>
+
+        <div class="video-grid">
+            
+            <div class="video-carda">
+                <a href="https://www.youtube.com/watch?v=dOuBb4bmJTg" target="_blank">
+                    <div class="thumbnail-container">
+                        <img src="https://img.youtube.com/vi/dOuBb4bmJTg/maxresdefault.jpg" alt="Thumbnail">
+                    </div>
+                </a>
+                <div class="video-info">
+                    <h3>#shivampatel1916 Special</h3>
+                    <div class="card-footer">
+                        <span class="badge">92.1% Retention</span>
+                        <a href="https://www.youtube.com/watch?v=dOuBb4bmJTg" class="watch-btn">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-carda">
+                <a href="https://www.youtube.com/watch?v=5vmbGwFKYr8" target="_blank">
+                    <div class="thumbnail-container">
+                        <img src="https://img.youtube.com/vi/5vmbGwFKYr8/maxresdefault.jpg" alt="Thumbnail">
+                    </div>
+                </a>
+                <div class="video-info">
+                    <h3>Vlog: My New Journey</h3>
+                    <div class="card-footer">
+                        <span class="badge">Trending</span>
+                        <a href="https://www.youtube.com/watch?v=5vmbGwFKYr8" class="watch-btn">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-carda">
+                <a href="https://youtube.com/shorts/isqujTuad1I" target="_blank">
+                    <div class="thumbnail-container">
+                        <img src="https://img.youtube.com/vi/isqujTuad1I/maxresdefault.jpg" alt="Thumbnail">
+                    </div>
+                </a>
+                <div class="video-info">
+                    <h3>Special 900K Celebration</h3>
+                    <div class="card-footer">
+                        <span class="badge">Must Watch</span>
+                        <a href="https://youtube.com/shorts/isqujTuad1I" class="watch-btn">Watch Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="more-videos">
+            <a href="https://youtube.com/@shivampatel1916" target="_blank" class="btn-view-all">View All Videos</a>
+        </div>
+    </section>
+    <footer>
+        <p>Follow Me On</p>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/shivam_patel_yt_?igsh=MWR1cXVnZnBqa2hlbw=="><i class="fab fa-instagram"></i></a>
+            <a href="https://youtube.com/@shivampatel1916?si=wkUpJz7F6I2pM-hR"><i class="fab fa-youtube"></i></a>
+            <a href="https://x.com/ShivamPatel1916"><i class="fab fa-twitter"></i></a>
+        </div>
+            <div class="footer-links" style="margin-top: 20px;">
+        <a href="p.html" style="color: #888; text-decoration: none; font-size: 14px;">Privacy Policy</a> | 
+        <a href="tc.html" style="color: #888; text-decoration: none; font-size: 14px;">Terms & Conditions</a>
+    </div>
+        <p>&copy; 2026 Shivam Patel. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
